@@ -1,0 +1,220 @@
+:root {
+    --primary: #1A73E8;
+    --secondary: #0E9F6E;
+    --accent: #F4B400;
+    --dark: #1A1A1A;
+    --light: #f5f5f5;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: var(--light);
+    margin: 0;
+    padding: 0;
+    color: var(--dark);
+}
+
+/* =====================
+ HEADER
+======================*/
+.header {
+    background: var(--primary);
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+
+.logo {
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+.desktop-nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.desktop-nav a:hover {
+    color: var(--accent);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #fff;
+}
+
+/* =====================
+ MOBILE NAV
+======================*/
+.mobile-nav {
+    display: none;
+    background: var(--primary);
+    width: 100%;
+}
+
+.mobile-nav a {
+    display: block;
+    padding: 15px;
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+/* =====================
+ HERO SECTION
+======================*/
+.hero {
+    height: 450px;
+    background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") center/cover;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.4);
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    animation: fadeDown 1s ease;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    animation: fadeUp 1s ease;
+}
+
+.btn {
+    background: var(--accent);
+    color: #000;
+    padding: 10px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #d69b00;
+}
+
+/* =====================
+ SECTIONS
+======================*/
+.content-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    color: var(--primary);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* =====================
+ BLOG CARDS
+======================*/
+.post-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 25px;
+}
+
+.post-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.post-card:hover {
+    transform: translateY(-6px);
+}
+
+.post-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.meta {
+    font-size: 0.9rem;
+    color: gray;
+    margin: 0 15px;
+}
+
+.read-more {
+    display: block;
+    padding: 12px;
+    text-align: center;
+    background: var(--light);
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* =====================
+ DESTINATIONS
+======================*/
+.destination-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+/* =====================
+ FOOTER
+======================*/
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: var(--dark);
+    color: #fff;
+    margin-top: 40px;
+}
+
+/* =====================
+ ANIMATIONS
+======================*/
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* =====================
+ RESPONSIVE
+======================*/
+@media (max-width: 768px) {
+    .desktop-nav { display: none; }
+    .menu-toggle { display: block; }
+}
